@@ -1,0 +1,9 @@
+title = "i-choose-you gitleaks config"
+
+[allowlist]
+  paths = [
+    '''\.gitleaks\.toml$''',
+    '''SECURITY\.md$''',
+    '''\.env\.example$''',
+    '''package-lock\.json$''',
+  ]
