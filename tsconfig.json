@@ -16,6 +16,7 @@
   ],
   "exclude": [
     "node_modules",
-    "api"
+    "api",
+    "supabase/functions"
   ]
 }
